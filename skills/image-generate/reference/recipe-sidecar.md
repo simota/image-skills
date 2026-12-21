@@ -39,7 +39,7 @@ after failure or concurrent work. Unknown-origin photographs do not need a
 generation recipe and should not be sent to this directory-wide checker.
 
 It refuses to overwrite an existing file or recipe: that is a sibling-version
-decision for a person (`naming` in the delivering skill), not something a tool
+decision for a person (`playbooks/naming.md`), not something a tool
 does quietly. It also refuses a destination whose extension names another
 format — a JPEG placed as `.png` is a conversion nobody performed — and
 `check` reports the same mismatch on a file renamed or converted afterwards. An

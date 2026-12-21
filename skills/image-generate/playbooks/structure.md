@@ -6,7 +6,7 @@ same picture, and only one of them can be diffed when the result changes.
 
 ## Write it as labelled lines
 
-The backing skill reformats whatever it receives into a labelled spec anyway.
+Codex's backing skill reformats whatever it receives into a labelled spec anyway.
 Sending a paragraph means that reformatting happens invisibly, by something
 that is guessing which clause was the subject.
 

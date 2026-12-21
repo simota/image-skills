@@ -11,9 +11,10 @@ Phases: `CLASSIFY → STRUCTURE → CONSTRAIN → SIZE → VARY → RECORD`.
 
 ## Before starting
 
-- **Classify the request first.** The backing skill keys its whole behaviour off
-  a use-case slug, and a prompt written without one gets classified anyway —
-  by the generator, silently, possibly differently each run
+- **Classify the request first.** Codex's backing skill keys its whole behaviour
+  off a use-case slug, and classifies a prompt written without one anyway —
+  silently, possibly differently each run. `agy` has no slugs; there the use
+  case is wording inside the prompt
 - **Read the brief's exclusions.** They become the `Avoid` line verbatim; a
   prompt that restates the inclusions and drops the exclusions has kept the
   easy half

@@ -20,7 +20,7 @@ arrives as a paragraph.
 
 ## The moments a run speaks
 
-Four, and no others. Each owes something different, and **what is right at one moment is
+Each of these owes something different, and **what is right at one moment is
 noise at the next.**
 
 | Moment | What it owes | Ceiling |

@@ -81,11 +81,11 @@ is proposed in the dialogue rather than invented on the way.
 **An ambiguous or inconsistent term is never resolved by a silent choice.**
 Two meanings for one word, or two names for one concept, is a question
 (`_image/REPORT.md`): one question, with the default named — the spelling the
-brand files and the host already use most. The answer lands in `terms` and is
-appended to the glossary as `term · means · not to be called`, so the next run
-inherits the decision rather than the ambiguity. A `T1` may create the glossary
-for its first settled term; a `T0` never does — it marks what it found
-`OUT-OF-SCOPE` and moves on.
+brand files and the host already use most. The answer lands in `terms`, and a
+skill holding `Write` appends it to the glossary as
+`term · means · not to be called`, so the next run inherits the
+decision rather than the ambiguity. A `T1` may create the glossary for its first settled
+term; a `T0` never does — it marks what it found `OUT-OF-SCOPE` and moves on.
 
 ## Constraints do not loosen mid-run
 

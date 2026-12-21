@@ -64,10 +64,8 @@ Those exist only on the fallback CLI path, which needs `OPENAI_API_KEY` and is
 not entered without asking. The full surface is in the backing skill's own
 `references/cli.md` and `references/image-api.md`, under the install path above.
 
-A sibling page in this set covers the same ground for prompt writing, but it is
-not linked from here: a relative path out of one skill directory into another
-resolves only when both happen to be installed, and a pack may carry one
-without the other.
+`reference/control-surface.md` covers the same ground for prompt writing, beside
+the other generator's controls.
 
 ## Observed behaviour worth knowing
 

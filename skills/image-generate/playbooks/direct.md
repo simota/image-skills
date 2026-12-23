@@ -40,6 +40,9 @@ Phases: `PURPOSE → SURVEY → REFERENCE → DECIDE → BRIEF`.
   before anything about how it looks
 - Always: write the exclusions with the inclusions. "Warm, human, unposed" and
   "no stock-photo handshakes, no glass buildings" are one decision
+- Always: take the look to physical detail — light, surfaces, depth, palette, and
+  the one detail a second look finds — so the picture is art-directed rather than
+  merely described. A plain picture is a choice the brief states, not the default
 - Always: name the crop the picture has to survive — a hero cropped square on
   mobile is two compositions
 - Always: get permission first when the direction departs from the product's

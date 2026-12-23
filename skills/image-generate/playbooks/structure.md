@@ -31,6 +31,11 @@ Use the lines that carry a decision. An empty line is deleted, not filled with
 something plausible — a `Color palette:` invented to avoid a blank is a
 decision nobody made, and it will be defended in review as though it were one.
 
+A blank look line — composition, light, palette, materials — is a question for
+the brief before it is a deletion. The generator fills what is left out with
+its average, so a request naming only a subject and a mood comes back plain.
+Settle those lines in the brief, then send them.
+
 ## The order inside a line
 
 Wide to narrow: scene, then subject, then detail, then constraint. This matches
@@ -39,7 +44,9 @@ one against a brief.
 
 ## Length
 
-Short and specific beats long and thorough. Every additional clause competes
+Specific beats thorough. Spend the words on the few physical details that make
+this picture: where the light falls, what the surfaces are, what is sharp and
+what is not, the one detail a second look finds. Every additional clause competes
 with the others for attention, and past a point adding detail starts *removing*
 control — the thing you cared about is now one of thirty things.
 

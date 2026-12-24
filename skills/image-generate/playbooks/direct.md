@@ -26,6 +26,7 @@ Phases: `PURPOSE → SURVEY → REFERENCE → DECIDE → BRIEF`.
 |---|---|
 | A reference image or product was handed over | [reference-reading](reference-reading.md) — take the principle, name it, and say what was deliberately not copied |
 | Deciding what is in frame and how it sits | [subject-and-frame](subject-and-frame.md) |
+| Settling light, colour, camera, surface and air | [look-spec](../reference/look-spec.md) — the decisions, which to settle first, and what each medium turns on |
 | Writing the brief itself | [direction-brief](../reference/direction-brief.md) — the fields, and what an empty one means |
 | Choosing words that will survive into a prompt | [style-vocabulary](../reference/style-vocabulary.md) — which descriptions move an image model and which are decoration |
 | Describing what the direction departs from | [imgfacts](../imgfacts.py) — dimensions, format and colour read off the existing files, so `baseline` is measured rather than recalled |

@@ -20,9 +20,9 @@ first impression is data rather than the verdict.
 5. **Compare what survives on the soft axes.** Usually two candidates
 6. **Name the axis that decided it.** Not an adjective
 
-Between survivors that hold every axis, the better picture wins: the stronger
-focal point, the more convincing light and surfaces, the cleaner silhouette at
-the size it ships. Name which.
+Between survivors that hold every axis, the better picture wins: compare in the
+order of [look-spec](../reference/look-spec.md) § Settle first, at the size it
+ships, and name the first clear difference.
 
 ## What eliminates regardless of beauty
 

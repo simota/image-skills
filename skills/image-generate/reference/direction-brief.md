@@ -24,8 +24,9 @@ budget: "<paid generations this is worth>"
 open_questions: []
 terms: {}
 
-# direction adds these three; the four stages downstream read them
+# direction adds these four; the stages downstream read them
 subject: "<noun phrase · action · setting · framing · light · negative space>"
+look: "<style · camera · palette · light · surfaces · air>"   # from look-spec
 crops: ["<composed for>", "<must also survive>"]
 references:
   - { source: "<path or description>", took: "...", left: "..." }
@@ -42,6 +43,7 @@ references:
 | `standard` | Every candidate is arguable and the loop has no exit |
 | `budget` | Generation has no stopping point |
 | `subject` | The generator invents one |
+| `look` | The generator fills it with its average, and the picture comes back plain |
 | `crops` | The picture is composed for one container and clipped by the others |
 | `references` | Fine. Most briefs have none, and a brief with none is not worse |
 | `terms` | Fine when no term was coined or disputed |
@@ -65,6 +67,9 @@ budget: "4 generations"
 subject: "a worn wooden desk at an angle · nothing happening · a small room at
           dusk · three-quarter view from standing height · one warm lamp from
           the right · upper third empty"
+look: "photograph, no staging · 35mm view, focus on the desk edge · cool greys,
+       amber only in the lamp · hard warm key, no fill, long shadows · scuffed
+       oak, matte paper · still, slightly dusty air"
 crops: ["16:9, composed for", "1:1 centre crop must still hold the lamp"]
 references: []
 open_questions: []

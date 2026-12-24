@@ -35,6 +35,19 @@ Global scope alone does not prove that the request was wrong.
 quadrant by quadrant, then at the shipping size. Most "not quite right" is one
 locatable thing, and the rest is usually two.
 
+**The word names a quality.** Translate it into what is missing, then point at
+where it is missing:
+
+| Said | Usually missing | Change |
+|---|---|---|
+| flat | a light direction, contact shadows, a value range | light, then depth layers |
+| busy | one focal point, quiet areas | remove or mute what competes |
+| plain | an accent, surface detail, a middle ground | palette, materials, setting |
+| plastic | roughness, fine relief, wear | materials |
+| pasted on | shared light, colour and sharpness; a contact shadow | light and edges at the join |
+| stiff | a line of action, weight on one side | pose |
+| generic | a silhouette or motif only this subject has | back to the brief |
+
 ## Invariants come before the change
 
 Everything that must not move is written down first — subject, crop, palette,

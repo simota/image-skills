@@ -34,7 +34,8 @@ decision nobody made, and it will be defended in review as though it were one.
 A blank look line — composition, light, palette, materials — is a question for
 the brief before it is a deletion. The generator fills what is left out with
 its average, so a request naming only a subject and a mood comes back plain.
-Settle those lines in the brief, then send them.
+Settle those lines in the brief, then send them;
+[look-spec](../reference/look-spec.md) lists what each line can decide.
 
 ## The order inside a line
 

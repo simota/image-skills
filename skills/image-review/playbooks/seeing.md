@@ -41,7 +41,11 @@ expectation of perfect typography.
 **6 · Now read the brief.** Then go back through and check each axis. Off-brief
 is a defect of the run and it is ranked with the rest.
 
-**7 · At shipping size again.** Which of what you found is actually visible
+**7 · Craft, when quality is in question.** Read the categories that decide this
+medium in [quality-axes](../reference/quality-axes.md): a word each, the place
+that shows it, then the three weakest. Nothing broken can still be flat.
+
+**8 · At shipping size again.** Which of what you found is actually visible
 here? A defect nobody will see is a note, not a finding — say which findings
 exist only at full size.
 

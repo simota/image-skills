@@ -33,7 +33,9 @@ Not because of how it looks — because of what it does.
 - **Departure from the reference.** The reference was for a principle, not a
   target. Check the brief's `left` line before calling it a defect
 - **Preference dressed as craft.** "The composition would be stronger the other
-  way round" is direction, not a defect, and it belongs upstream
+  way round" is direction, not a defect, and it belongs upstream. A weakness
+  located against a named category of `quality-axes` is craft: report it there,
+  and rank it only when a viewer would notice it in place
 
 ## What is usually under-ranked
 

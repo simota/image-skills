@@ -37,6 +37,15 @@ Not seen: <crops not checked, members not opened, sizes not viewed>
 | 2 | major | subject's left hand | six digits | — |
 | 3 | minor | lower right, at 100% only | repeating grain pattern | — |
 
+## Craft (when quality was asked about)
+
+Medium: illustration. Holds: 1, 3, 4, 13. n/a: 9, 11
+
+| Category | Reads | Where | Once it is right |
+|---|---|---|---|
+| 6 Lighting | fails | the stall and its keeper | one lantern lights both from the left |
+| 7 Volume | partly | crates, lower left | a contact shadow seats them on the ground |
+
 ## Evidence
 
 | Claim | Grade | How |
@@ -73,6 +82,9 @@ has been read, nobody in the room can un-know it.
 
 **Every finding is located.** A row with no `Where` is not a finding; it is an
 opinion, and it is ranked `note` with the reason it could not be located.
+
+**Craft is beside the verdict, not inside it.** It names what would lift the
+picture, weakest first, and no total: usable and plain is a possible answer.
 
 **Evidence rows are per claim**, not per image. A report with one evidence row
 has graded the act of reviewing rather than the things it concluded.

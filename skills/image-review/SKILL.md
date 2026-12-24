@@ -1,6 +1,6 @@
 ---
 name: image-review
-description: "Judging a generated image against what it was for: artefacts, anatomy and text errors, off-brief drift, a ranked verdict, and whether it is usable or not. Report-only."
+description: "Judging a generated image against what it was for: artefacts, anatomy and text errors, off-brief drift, craft quality, a ranked verdict, and whether it is usable or not. Report-only."
 allowed-tools: Read, Grep, Glob, Bash
 ---
 <!-- image:contract -->
@@ -60,7 +60,7 @@ Phases: `OPEN → SWEEP → LOCATE → RANK → VERDICT`.
 |---|---|
 | Working through an image methodically | [seeing](playbooks/seeing.md) — an order of looking that does not start where the eye wants to |
 | Deciding how much a defect matters | [severity](playbooks/severity.md) — ranked by what a viewer of this surface would notice, not by how odd it is up close |
-| Naming what you are looking at | [defect-catalogue](reference/defect-catalogue.md) — the failures this class of generator produces, and where they hide |
+| Naming what you are looking at, or asked how good it is | [defect-catalogue](reference/defect-catalogue.md) — the failures this class of generator produces, and where they hide. [quality-axes](reference/quality-axes.md) — craft in twenty categories weighed by medium: a word each and the three weakest places, never a score |
 | A finding spans places, an order, or a region | [visualise](playbooks/visualise.md) — a reader who has to reassemble it will skim it. ASCII by default, and the drawing carries the finding's evidence grade, never a better one |
 | Writing the report | [report-template](reference/report-template.md) |
 | Stating a dimension, a format or a byte size | [imgfacts](imgfacts.py) — read it off the file; a property carried over from the request is `asserted` |

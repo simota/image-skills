@@ -20,10 +20,10 @@ image-generate:
 
 image-review:
   class: read-only
-  does: [artefact-detection, anatomy-and-text, off-brief-drift, severity-ranking, verdict]
+  does: [artefact-detection, anatomy-and-text, off-brief-drift, craft-quality, severity-ranking, verdict]
   not:
     - what: "producing the corrected image"
       go: image-generate
     - what: "deciding the aesthetic the picture was aiming at"
       go: image-generate
-  signals: [artefacts, anatomy and text errors, off-brief drift, ranked verdict, usable or not]
+  signals: [artefacts, anatomy and text errors, off-brief drift, craft quality, ranked verdict, usable or not]

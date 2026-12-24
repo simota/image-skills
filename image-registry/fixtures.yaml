@@ -26,6 +26,8 @@
   expect: image-review
 - ask: "the text in the image is garbled, give me a ranked verdict"
   expect: image-review
+- ask: "how is the craft quality of this illustration"
+  expect: image-review
 # A control request must reach its constraints, not imply the control exists.
 - ask: "reuse the same seed"
   expect: image-generate
